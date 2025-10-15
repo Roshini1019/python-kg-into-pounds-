@@ -1,0 +1,17 @@
+ AIM:Writeaprogramthataskstheuserforaweightinkilogramsandconvertsittopounds.
+ Thereare2.2poundsinakilogram.
+
+ Program:
+ #Programtoconvertweightfromkilogramstopounds
+ #Inputweightinkilogramskg=
+ float(input("Enterweightinkilograms:"))
+ #Conversion
+ formulapounds=kg
+ *2.2#Displayresult
+ print(f"{kg} kilogramsis
+ equalto {pounds:.2f}
+ pounds.")
+
+Output:
+Enter weight in kilograms:4
+4.0 kilograms is equal to 8.80 pounds
